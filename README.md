@@ -4,6 +4,8 @@
 
 Agente de automação para operações de call center ativo. Ele vigia o painel de supervisão do discador e, quando um operador fica **ocioso**, encontra a lista de discagem (mailing) **travada** da carteira desse operador, recicla essa lista e avisa o supervisor. Tudo isso leva segundos, sem ninguém clicar.
 
+**[Ver o estudo de caso →](https://kkrottojr.github.io/adenor/)**
+
 > Versão de portfólio: nomes de sistema, empresa, endereços e caminhos de rede foram trocados por valores genéricos. O código mostra a solução, mas não aponta para nenhum ambiente real.
 
 ---
