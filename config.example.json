@@ -1,0 +1,7 @@
+{
+  "simular": true,
+  "url_base": "https://discador.exemplo.com/app/#/supervisao/",
+  "rota_painel": "painel",
+  "rota_mailings": "mailings",
+  "pasta_coordenacao": "\\\\servidor\\compartilhado\\Adenor_coordenacao"
+}
